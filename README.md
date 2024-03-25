@@ -3,14 +3,21 @@
 SMEServer Koozali local git repo for php-pear-XML-RPC2  
 
 ## Documentation
-<br />https://metacpan.org/pod/php-pear-XML-RPC2
+<br />https://pear.php.net/package/XML_RPC2
 
 ## Bugzilla
-CPAN bug report are [here](https://rt.cpan.org/Public/Dist/Display.html?Name=php-pear-XML-RPC2)
+Pear bug report are [here](https://pear.php.net/bugs/search.php?cmd=display&package_name[]=XML_RPC2&status=OpenFeedback&bug_type=Bugs)
 
 Show list of Koozali outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?component=php-pear-XML-RPC2&product=SME%20Server%2011.X&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)
 
 ## Description
 
+XML_RPC2 is a pear package providing XML_RPC client and server services.
+XML-RPC is a simple remote procedure call protocol built using HTTP as
+transport and XML as encoding.
+As a client library, XML_RPC2 is capable of creating a proxy class which
+exposes the methods exported by the server. As a server library, XML_RPC2
+is capable of exposing methods from a class or object instance, seamlessly
+exporting local methods as remotely callable procedures.
 
 
